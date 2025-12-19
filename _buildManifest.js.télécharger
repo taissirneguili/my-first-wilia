@@ -1,0 +1,502 @@
+self.__BUILD_MANIFEST = {
+  "/": [
+    "static/chunks/d9768a1404a08ac7.js"
+  ],
+  "/_error": [
+    "static/chunks/e5759b6d51fff911.js"
+  ],
+  "/account": [
+    "static/chunks/b5191f7b625fe04d.js"
+  ],
+  "/account/additional-billing-settings": [
+    "static/chunks/cf3330f1e25c3ccf.js"
+  ],
+  "/actionCode": [
+    "static/chunks/05d3439c285a5fba.js"
+  ],
+  "/agentInboxAuth": [
+    "static/chunks/053bf5fcd579655e.js"
+  ],
+  "/agentVerify": [
+    "static/chunks/d7ab894e2085c630.js"
+  ],
+  "/agentVerify2": [
+    "static/chunks/dc6f595e09058d49.js"
+  ],
+  "/appTest": [
+    "static/chunks/d9ace43df043d2e8.js"
+  ],
+  "/auth": [
+    "static/chunks/853d5d59a7fb8b1c.js"
+  ],
+  "/authComplete": [
+    "static/chunks/f3a4c4c85397258b.js"
+  ],
+  "/authWithReplco": [
+    "static/chunks/9690ddc1fe1ecbbe.js"
+  ],
+  "/authWithReplcoCloser": [
+    "static/chunks/9cb97d69c8f8cba4.js"
+  ],
+  "/blank": [
+    "static/chunks/ef71756da2474b74.js"
+  ],
+  "/brandkit": [
+    "static/chunks/401e237245381307.js"
+  ],
+  "/cashOut": [
+    "static/chunks/e8f3b4262b3a4116.js"
+  ],
+  "/checkout": [
+    "static/chunks/c3c854a67e248834.js"
+  ],
+  "/cli": [
+    "static/chunks/bc75e90ece529457.js"
+  ],
+  "/communityHub": [
+    "static/chunks/d3a79f7b376d9fea.js"
+  ],
+  "/cycles": [
+    "static/chunks/9522d705f9031ba6.js"
+  ],
+  "/cyclesRedirect": [
+    "static/chunks/707ad2e1668ab9de.js"
+  ],
+  "/deeplink-handler": [
+    "static/chunks/ea40fb4bdc9152ac.js"
+  ],
+  "/deployment-login": [
+    "static/chunks/e61708459745e377.js"
+  ],
+  "/desktop": [
+    "static/chunks/dfbcb4f6b341e208.js"
+  ],
+  "/desktopApp/auth": [
+    "static/chunks/b988aca37230b223.js"
+  ],
+  "/desktopApp/authSuccess": [
+    "static/chunks/4a3f41ae7e200f1e.js"
+  ],
+  "/desktopApp/home": [
+    "static/chunks/165ee53674f76855.js"
+  ],
+  "/desktopApp/open": [
+    "static/chunks/77fccf57ae1a7c45.js"
+  ],
+  "/dev/confetti": [
+    "static/chunks/68c7009ab1348415.js"
+  ],
+  "/developer-frameworks": [
+    "static/chunks/75d84036041d25d5.js"
+  ],
+  "/developerDay": [
+    "static/chunks/c3f7d3aece29d184.js"
+  ],
+  "/evaluations": [
+    "static/chunks/06b669033517b4b3.js"
+  ],
+  "/expiredPrivateRepl": [
+    "static/chunks/e7d220142c409173.js"
+  ],
+  "/extensions": [
+    "static/chunks/147a6cef25cb5130.js"
+  ],
+  "/extensions/extension": [
+    "static/chunks/11ef2824a72c8a99.js"
+  ],
+  "/externalClaim": [
+    "static/chunks/74e46738382c0f2b.js"
+  ],
+  "/forgot": [
+    "static/chunks/332c772ee2398a84.js"
+  ],
+  "/glitch": [
+    "static/chunks/fa764c3e7a50c920.js"
+  ],
+  "/googlenext": [
+    "static/chunks/bd3ad5a0cba0474c.js"
+  ],
+  "/grab": [
+    "static/chunks/1c30086383d30fcc.js"
+  ],
+  "/help": [
+    "static/chunks/d5ec7e2073c3a747.js"
+  ],
+  "/home": [
+    "static/chunks/7681b0d84a68af3e.js"
+  ],
+  "/hostingDeployments": [
+    "static/chunks/9f2313e7944e0513.js"
+  ],
+  "/hostingDeployments/hostingDeployment": [
+    "static/chunks/8e8c3447e7ecce75.js"
+  ],
+  "/import": [
+    "static/chunks/a36ba24ee42afb91.js"
+  ],
+  "/import/[provider]": [
+    "static/chunks/3f50561939a7a39e.js"
+  ],
+  "/instantGitHubContentsImport": [
+    "static/chunks/d13f16f8f6e92e96.js"
+  ],
+  "/instantGitHubImport": [
+    "static/chunks/a22a6507ab44a8d4.js"
+  ],
+  "/integrations": [
+    "static/chunks/4b08ff0e23bc5b64.js"
+  ],
+  "/integrations/[connectorName]": [
+    "static/chunks/7dc168f7648601a7.js"
+  ],
+  "/integrations/[connectorName]/apps/[appId]": [
+    "static/chunks/72712ef9f3f2a31f.js"
+  ],
+  "/language": [
+    "static/chunks/a9fc7087a841f50d.js"
+  ],
+  "/learn/course": [
+    "static/chunks/e2cf21d84a8bf78a.js"
+  ],
+  "/learn/hub": [
+    "static/chunks/b9c7ebd0764fc3b9.js"
+  ],
+  "/learn/learnLandingPage": [
+    "static/chunks/2bb6dd1aceba2aef.js"
+  ],
+  "/mark": [
+    "static/chunks/9c5b86119f2d012d.js"
+  ],
+  "/mobile": [
+    "static/chunks/1206eb7d80c8d468.js"
+  ],
+  "/mobileApp/home": [
+    "static/chunks/5750002479caea27.js"
+  ],
+  "/mobileApp/startWithAI": [
+    "static/chunks/c49a400fe51f88ca.js"
+  ],
+  "/mobileDownload": [
+    "static/chunks/46e980c1a587a9aa.js"
+  ],
+  "/mock-home": [
+    "static/chunks/c5be0dcf4f27eaf4.js"
+  ],
+  "/native-saml-sign-in": [
+    "static/chunks/0a95102f3a329daa.js"
+  ],
+  "/new": [
+    "static/chunks/2f15ff2e99fe1fce.js"
+  ],
+  "/newExtension": [
+    "static/chunks/44a4f617f13e0d1b.js"
+  ],
+  "/notifications": [
+    "static/chunks/4c3541bfc1b9dfaf.js"
+  ],
+  "/pricing": [
+    "static/chunks/93b71578820603af.js"
+  ],
+  "/profile": [
+    "static/chunks/04a5b3e451eb2532.js"
+  ],
+  "/replEmbed": [
+    "static/chunks/7c601863a038cdbd.js"
+  ],
+  "/replEnvironmentDesktop": [
+    "static/chunks/903ceb93b381ca4a.js"
+  ],
+  "/replEnvironmentMobile": [
+    "static/chunks/26615015e38b70e2.js"
+  ],
+  "/replView": [
+    "static/chunks/1abeee68146ab4ba.js"
+  ],
+  "/replitAuth": [
+    "static/chunks/83146cbfb47a1eee.js"
+  ],
+  "/replitAuthConsent": [
+    "static/chunks/4fbff157404cc1c5.js"
+  ],
+  "/replitAuthError": [
+    "static/chunks/6184e66b7477244a.js"
+  ],
+  "/replsDashboard": [
+    "static/chunks/82f3e721565a1c6f.js"
+  ],
+  "/routeTest": [
+    "static/chunks/bf3a603361dada08.js"
+  ],
+  "/search": [
+    "static/chunks/37fe176013c57137.js"
+  ],
+  "/site/githubClassroomNotice": [
+    "static/chunks/25ced6882d8e6abc.js"
+  ],
+  "/stripe-checkout-error": [
+    "static/chunks/3f2208c914f79ba3.js"
+  ],
+  "/stripe-checkout-success": [
+    "static/chunks/07362e366ec48aa6.js"
+  ],
+  "/t/[orgSlug]": [
+    "static/chunks/21b943c56479ef0b.js"
+  ],
+  "/t/[orgSlug]/accept-invite/[inviteCode]": [
+    "static/chunks/0fd594eec2dab8f1.js"
+  ],
+  "/t/[orgSlug]/accept-sponsored-subscription/[inviteCode]": [
+    "static/chunks/1943db81e9a813d9.js"
+  ],
+  "/t/[orgSlug]/analytics": [
+    "static/chunks/85e3141e7add77e8.js"
+  ],
+  "/t/[orgSlug]/deployments": [
+    "static/chunks/a8d3f4cd25f45fe1.js"
+  ],
+  "/t/[orgSlug]/developer-frameworks": [
+    "static/chunks/7ecaf87e902b1588.js"
+  ],
+  "/t/[orgSlug]/groups": [
+    "static/chunks/f6459b4ed12b5402.js"
+  ],
+  "/t/[orgSlug]/groups/[groupSlug]/[groupId]/members": [
+    "static/chunks/caa1a37e371631be.js"
+  ],
+  "/t/[orgSlug]/groups/[groupSlug]/[groupId]/permissions": [
+    "static/chunks/0120b382547b18a1.js"
+  ],
+  "/t/[orgSlug]/groups/[groupSlug]/[groupId]/settings": [
+    "static/chunks/98a95404279fcfb8.js"
+  ],
+  "/t/[orgSlug]/integrations": [
+    "static/chunks/c1b8e97886fa287d.js"
+  ],
+  "/t/[orgSlug]/integrations/[connectorName]": [
+    "static/chunks/e512f283b5e3dc12.js"
+  ],
+  "/t/[orgSlug]/integrations/[connectorName]/apps/[appId]": [
+    "static/chunks/e4a05d7aa7e27232.js"
+  ],
+  "/t/[orgSlug]/members": [
+    "static/chunks/b70daf86a26b448b.js"
+  ],
+  "/t/[orgSlug]/profile": [
+    "static/chunks/180146a4eb26f292.js"
+  ],
+  "/t/[orgSlug]/profile/settings": [
+    "static/chunks/c6fca7325b3a6e9a.js"
+  ],
+  "/t/[orgSlug]/projects": [
+    "static/chunks/ccfca26de2551081.js"
+  ],
+  "/t/[orgSlug]/projects/[projectId]": [
+    "static/chunks/e88fa040564fcd65.js"
+  ],
+  "/t/[orgSlug]/repls": [
+    "static/chunks/364f5def107ba193.js"
+  ],
+  "/t/[orgSlug]/security": [
+    "static/chunks/93089b6be54cbcee.js"
+  ],
+  "/t/[orgSlug]/settings/[[...tab]]": [
+    "static/chunks/723ef3fef90b29cd.js"
+  ],
+  "/t/[orgSlug]/theme-editor": [
+    "static/chunks/14126df97e179342.js"
+  ],
+  "/t/[orgSlug]/usage": [
+    "static/chunks/d6402e659053cd21.js"
+  ],
+  "/t/join": [
+    "static/chunks/19c8a730cd3e9ff3.js"
+  ],
+  "/t/new": [
+    "static/chunks/913dd49dfbeabfc7.js"
+  ],
+  "/teamError": [
+    "static/chunks/fb94396a85180788.js"
+  ],
+  "/teams/join": [
+    "static/chunks/f39de77516353a50.js"
+  ],
+  "/teams/new": [
+    "static/chunks/7066033af81ad779.js"
+  ],
+  "/templates/templates": [
+    "static/chunks/b3bbbcad0eaf4f1c.js"
+  ],
+  "/templates/templatesCategory": [
+    "static/chunks/cbb4df735c5172ba.js"
+  ],
+  "/theme-editor": [
+    "static/chunks/63990ef22cf602ae.js"
+  ],
+  "/themes": [
+    "static/chunks/24f02a75f0e06693.js"
+  ],
+  "/themes/create": [
+    "static/chunks/780d27887b27248b.js"
+  ],
+  "/themes/edit": [
+    "static/chunks/e5223b6c74abff00.js"
+  ],
+  "/themes/theme": [
+    "static/chunks/7574c7167b7e1095.js"
+  ],
+  "/unauthorized-deployment": [
+    "static/chunks/e288fc7164f53822.js"
+  ],
+  "/unauthorized-devdomain": [
+    "static/chunks/9c7dbebbced1a0d9.js"
+  ],
+  "/usage": [
+    "static/chunks/488a8d3c5229c35b.js"
+  ],
+  "/userDataExport": [
+    "static/chunks/4265bf88c4e3e27d.js"
+  ],
+  "/verify": [
+    "static/chunks/107c325876a6520c.js"
+  ],
+  "/verifyEmail": [
+    "static/chunks/bafad9662e41cd0f.js"
+  ],
+  "/watchNixMigration": [
+    "static/chunks/51c2e02f7c3673fa.js"
+  ],
+  "/welcome": [
+    "static/chunks/4e89beeecc962924.js"
+  ],
+  "__rewrites": {
+    "afterFiles": [],
+    "beforeFiles": [],
+    "fallback": []
+  },
+  "sortedPages": [
+    "/",
+    "/_app",
+    "/_error",
+    "/account",
+    "/account/additional-billing-settings",
+    "/actionCode",
+    "/agentInboxAuth",
+    "/agentVerify",
+    "/agentVerify2",
+    "/appTest",
+    "/auth",
+    "/authComplete",
+    "/authWithReplco",
+    "/authWithReplcoCloser",
+    "/blank",
+    "/brandkit",
+    "/cashOut",
+    "/checkout",
+    "/cli",
+    "/communityHub",
+    "/cycles",
+    "/cyclesRedirect",
+    "/deeplink-handler",
+    "/deployment-login",
+    "/desktop",
+    "/desktopApp/auth",
+    "/desktopApp/authSuccess",
+    "/desktopApp/home",
+    "/desktopApp/open",
+    "/dev/confetti",
+    "/developer-frameworks",
+    "/developerDay",
+    "/evaluations",
+    "/expiredPrivateRepl",
+    "/extensions",
+    "/extensions/extension",
+    "/externalClaim",
+    "/forgot",
+    "/glitch",
+    "/googlenext",
+    "/grab",
+    "/help",
+    "/home",
+    "/hostingDeployments",
+    "/hostingDeployments/hostingDeployment",
+    "/import",
+    "/import/[provider]",
+    "/instantGitHubContentsImport",
+    "/instantGitHubImport",
+    "/integrations",
+    "/integrations/[connectorName]",
+    "/integrations/[connectorName]/apps/[appId]",
+    "/language",
+    "/learn/course",
+    "/learn/hub",
+    "/learn/learnLandingPage",
+    "/mark",
+    "/mobile",
+    "/mobileApp/home",
+    "/mobileApp/startWithAI",
+    "/mobileDownload",
+    "/mock-home",
+    "/native-saml-sign-in",
+    "/new",
+    "/newExtension",
+    "/notifications",
+    "/pricing",
+    "/profile",
+    "/replEmbed",
+    "/replEnvironmentDesktop",
+    "/replEnvironmentMobile",
+    "/replView",
+    "/replitAuth",
+    "/replitAuthConsent",
+    "/replitAuthError",
+    "/replsDashboard",
+    "/routeTest",
+    "/search",
+    "/site/githubClassroomNotice",
+    "/stripe-checkout-error",
+    "/stripe-checkout-success",
+    "/t/join",
+    "/t/new",
+    "/t/[orgSlug]",
+    "/t/[orgSlug]/accept-invite/[inviteCode]",
+    "/t/[orgSlug]/accept-sponsored-subscription/[inviteCode]",
+    "/t/[orgSlug]/analytics",
+    "/t/[orgSlug]/deployments",
+    "/t/[orgSlug]/developer-frameworks",
+    "/t/[orgSlug]/groups",
+    "/t/[orgSlug]/groups/[groupSlug]/[groupId]/members",
+    "/t/[orgSlug]/groups/[groupSlug]/[groupId]/permissions",
+    "/t/[orgSlug]/groups/[groupSlug]/[groupId]/settings",
+    "/t/[orgSlug]/integrations",
+    "/t/[orgSlug]/integrations/[connectorName]",
+    "/t/[orgSlug]/integrations/[connectorName]/apps/[appId]",
+    "/t/[orgSlug]/members",
+    "/t/[orgSlug]/profile",
+    "/t/[orgSlug]/profile/settings",
+    "/t/[orgSlug]/projects",
+    "/t/[orgSlug]/projects/[projectId]",
+    "/t/[orgSlug]/repls",
+    "/t/[orgSlug]/security",
+    "/t/[orgSlug]/settings/[[...tab]]",
+    "/t/[orgSlug]/theme-editor",
+    "/t/[orgSlug]/usage",
+    "/teamError",
+    "/teams/join",
+    "/teams/new",
+    "/templates/templates",
+    "/templates/templatesCategory",
+    "/theme-editor",
+    "/themes",
+    "/themes/create",
+    "/themes/edit",
+    "/themes/theme",
+    "/unauthorized-deployment",
+    "/unauthorized-devdomain",
+    "/usage",
+    "/userDataExport",
+    "/verify",
+    "/verifyEmail",
+    "/watchNixMigration",
+    "/welcome"
+  ]
+};self.__BUILD_MANIFEST_CB && self.__BUILD_MANIFEST_CB()
